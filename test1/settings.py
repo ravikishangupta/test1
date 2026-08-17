@@ -9,7 +9,7 @@ https://docs.djangoproject.com/en/6.0/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.0/ref/settings/
 """
-
+SECRET_KEY = "sk_live_abcd1234ss8"
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
